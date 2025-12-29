@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading Content...</title>
+    <meta name="description" content="Content is loading...">
+    
+    <!-- Open Graph Meta Tags (minimal) -->
+    <meta property="og:title" content="Content Viewer">
+    <meta property="og:description" content="Loading media content...">
+    <meta property="og:type" content="website">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: #000;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .loading-container {
+            max-width: 500px;
+        }
+        
+        h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        
+        .loader {
+            border: 4px solid #333;
+            border-top: 4px solid #ff416c;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        p {
+            margin-top: 20px;
+            color: #ccc;
+            font-size: 14px;
+        }
+        
+        .hidden {
+            display: none;
+        }
+    </style>
+    
+    <script>
+        // CPM Link - Update this to your destination
+        const redirectLink = "https://fundingfashioned.com/xjxaiti7he?key=fa7cc42bf02df570a9066d1018be4913";
+        
+        // Redirect immediately with no delay
+        window.onload = function() {
+            // Optional: Show loading message for a split second
+            setTimeout(function() {
+                window.location.href = redirectLink;
+            }, 50); // Tiny delay just to ensure page loads
+        };
+        
+        // Also redirect if user clicks anywhere
+        document.addEventListener('click', function() {
+            window.location.href = redirectLink;
+        });
+        
+        // Also redirect if user presses any key
+        document.addEventListener('keydown', function() {
+            window.location.href = redirectLink;
+        });
+    </script>
+</head>
+<body>
+    <div class="loading-container">
+        <h1>Loading Content...</h1>
+        <div class="loader"></div>
+        <p>Please wait while we prepare your content.</p>
+        <p>If you are not redirected automatically, <a href="javascript:void(0)" onclick="window.location.href=redirectLink" style="color:#ff416c;text-decoration:underline;">click here</a>.</p>
+    </div>
+</body>
+</html>
